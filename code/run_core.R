@@ -1,0 +1,5 @@
+source(file.path("code", "00_utils.R"))
+source(file.path("code", "01_recalculate_effect_sizes.R"))
+source(file.path("code", "02_soil_type_grouping.R"))
+source(file.path("code", "03_main_effects.R"))
+source(file.path("code", "04_interaction_models.R"))

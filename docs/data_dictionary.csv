@@ -1,0 +1,63 @@
+Sheet,Column,Description,Values_or_units
+Raw_extraction_2x2,Num,raw extraction: Record identifier,
+Raw_extraction_2x2,Study,raw extraction: Study identifier,
+Raw_extraction_2x2,GCF_type,raw extraction: Global change driver,W; D; N; C
+Raw_extraction_2x2,Expt,raw extraction: Experiment identifier within study,
+Raw_extraction_2x2,Latitude,raw extraction: Study-site latitude,degrees
+Raw_extraction_2x2,Longitude,raw extraction: Study-site longitude,degrees
+Raw_extraction_2x2,Mean_T_C,raw extraction: Mean site temperature,degrees C
+Raw_extraction_2x2,Mean_P_mm,raw extraction: Mean annual precipitation,mm
+Raw_extraction_2x2,Ecosystem_type,raw extraction: Ecosystem type,
+Raw_extraction_2x2,Soil_type,raw extraction: Soil type reported by the source study,
+Raw_extraction_2x2,Location,raw extraction: Experiment location,field; pots
+Raw_extraction_2x2,Design,raw extraction: Experimental design,CRD; RCBD
+Raw_extraction_2x2,Source,raw extraction: Source location of extracted data,text; table; figure
+Raw_extraction_2x2,Function,raw extraction: Ecosystem function category,
+Raw_extraction_2x2,Response_variable,raw extraction: Measured response variable,
+Raw_extraction_2x2,Unit,raw extraction: Response-variable unit,
+Raw_extraction_2x2,Ygen,raw extraction: Response direction indicator,+; -
+Raw_extraction_2x2,Mean_CA,raw extraction: Mean without fauna under ambient conditions,response unit
+Raw_extraction_2x2,SD_CA,raw extraction: SD without fauna under ambient conditions,response unit
+Raw_extraction_2x2,N_CA,raw extraction: Replicate count without fauna under ambient conditions,
+Raw_extraction_2x2,Mean_CF,raw extraction: Mean without fauna under global change,response unit
+Raw_extraction_2x2,SD_CF,raw extraction: SD without fauna under global change,response unit
+Raw_extraction_2x2,N_CF,raw extraction: Replicate count without fauna under global change,
+Raw_extraction_2x2,Mean_TA,raw extraction: Mean with fauna under ambient conditions,response unit
+Raw_extraction_2x2,SD_TA,raw extraction: SD with fauna under ambient conditions,response unit
+Raw_extraction_2x2,N_TA,raw extraction: Replicate count with fauna under ambient conditions,
+Raw_extraction_2x2,Mean_TF,raw extraction: Mean with fauna under global change,response unit
+Raw_extraction_2x2,SD_TF,raw extraction: SD with fauna under global change,response unit
+Raw_extraction_2x2,N_TF,raw extraction: Replicate count with fauna under global change,
+Raw_extraction_2x2,Treatment_duration,raw extraction: Experiment duration,as recorded
+Raw_extraction_2x2,Duration_unit,raw extraction: Duration unit,days; months; years
+Raw_extraction_2x2,Fauna_method,raw extraction: Soil-fauna manipulation method,
+Raw_extraction_2x2,Soil_fauna_group,raw extraction: Reported soil-fauna taxon or group,
+Raw_extraction_2x2,Faunal_group,raw extraction: Harmonized functional group,
+Raw_extraction_2x2,Body_size,raw extraction: Harmonized body-size class,
+Raw_extraction_2x2,Richness,raw extraction: Reported richness,
+Raw_extraction_2x2,Density_ind_m2,raw extraction: Reported density,individuals per square metre
+Raw_extraction_2x2,Litter_type,raw extraction: Litter type,
+Raw_extraction_2x2,Plant_life_form,raw extraction: Plant life form,
+Raw_extraction_2x2,Multiple_factors,raw extraction: Multiple global-change-factor indicator,Y; N
+Raw_extraction_2x2,Multiple_fauna,raw extraction: Multiple soil-fauna group indicator,Y; N
+Raw_extraction_2x2,Notes,raw extraction: Extraction notes,
+lnRR_A,Study,derived effect size: Study identifier,
+lnRR_A,Expt,derived effect size: Experiment identifier within study,
+lnRR_A,lnRR,derived effect size: Natural-log response ratio for the soil-fauna contrast,
+lnRR_A,var_lnRR,derived effect size: Sampling variance of lnRR,
+lnRR_A,SE_lnRR,derived effect size: Standard error of lnRR,
+lnRR_G,Study,derived effect size: Study identifier,
+lnRR_G,Expt,derived effect size: Experiment identifier within study,
+lnRR_G,lnRR,derived effect size: Natural-log response ratio for the soil-fauna contrast,
+lnRR_G,var_lnRR,derived effect size: Sampling variance of lnRR,
+lnRR_G,SE_lnRR,derived effect size: Standard error of lnRR,
+Hedges_d,GCF_type,derived effect size: Global change driver,W; D; N; C
+Hedges_d,Num,derived effect size: Record identifier,
+Hedges_d,Study,derived effect size: Study identifier,
+Hedges_d,Expt,derived effect size: Experiment identifier within study,
+Hedges_d,d_climate,derived effect size: Hedges d or variance for the global-change main effect,
+Hedges_d,var_climate,derived effect size: Hedges d or variance for the global-change main effect,
+Hedges_d,d_fauna,derived effect size: Hedges d or variance for the soil-fauna main effect,
+Hedges_d,var_fauna,derived effect size: Hedges d or variance for the soil-fauna main effect,
+Hedges_d,d_interaction,derived effect size: Hedges d or variance for the soil-fauna by global-change interaction,
+Hedges_d,var_interaction,derived effect size: Hedges d or variance for the soil-fauna by global-change interaction,
